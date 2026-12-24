@@ -15,6 +15,18 @@
     {
       "name": "EntryAbility_label",
       "value": "联动实验室"
+    },
+    {
+      "name": "module_test_desc",
+      "value": "联动实验室自动化测试模块"
+    },
+    {
+      "name": "TestAbility_desc",
+      "value": "Hypium 测试入口 Ability"
+    },
+    {
+      "name": "TestAbility_label",
+      "value": "联动实验室测试"
     }
   ]
 }

@@ -84,7 +84,7 @@ export default function ruleEngineTest() {
       const res = RuleEngine.run([], env(30, 60, 500), '手动演练', 1700000000003, 1);
       expect(res.log.steps.length).assertEqual(0);
       expect(res.actions.length).assertEqual(0);
-      expect(res.log.result.indexOf('0')).assertLarger(-1);
+      expect(res.log.result.indexOf('没有规则命中')).assertLarger(-1);
     });
 
     // T08 异常：停用规则不参与判定
